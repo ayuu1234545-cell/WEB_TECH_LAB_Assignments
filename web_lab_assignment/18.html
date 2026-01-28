@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day of the Week</title>
+</head>
+<body>
+
+    <h2>Find Day of the Week</h2>
+
+    <input type="number" id="day" placeholder="Enter day number (1-7)">
+    <button onclick="findDay()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+        function findDay() {
+            let d = Number(document.getElementById("day").value);
+            let dayName;
+
+            switch (d) {
+                case 1:
+                    dayName = "Monday";
+                    break;
+                case 2:
+                    dayName = "Tuesday";
+                    break;
+                case 3:
+                    dayName = "Wednesday";
+                    break;
+                case 4:
+                    dayName = "Thursday";
+                    break;
+                case 5:
+                    dayName = "Friday";
+                    break;
+                case 6:
+                    dayName = "Saturday";
+                    break;
+                case 7:
+                    dayName = "Sunday";
+                    break;
+                default:
+                    dayName = "Invalid day number";
+            }
+
+            document.getElementById("result").innerHTML = dayName;
+        }
+    </script>
+
+</body>
+</html>

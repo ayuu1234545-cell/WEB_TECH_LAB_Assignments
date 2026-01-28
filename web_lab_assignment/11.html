@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Buzz Number Check</title>
+</head>
+<body>
+
+    <h2>Check Buzz Number</h2>
+
+    <input type="number" id="num" placeholder="Enter a number">
+    <button onclick="checkBuzz()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+        function checkBuzz() {
+            let n = document.getElementById("num").value;
+
+            if (n === "") {
+                document.getElementById("result").innerHTML = "Please enter a number";
+                return;
+            }
+
+            if (n % 10 === 7 || n % 7 === 0) {
+                document.getElementById("result").innerHTML = n + " is a Buzz Number";
+            } else {
+                document.getElementById("result").innerHTML = n + " is NOT a Buzz Number";
+            }
+        }
+    </script>
+
+</body>
+</html>

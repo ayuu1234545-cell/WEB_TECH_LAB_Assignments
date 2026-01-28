@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Palindrome Number</title>
+</head>
+<body>
+
+    <h2>Check Palindrome Number</h2>
+
+    <input type="number" id="num" placeholder="Enter a number">
+    <button onclick="checkPalindrome()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+        function checkPalindrome() {
+            let n = document.getElementById("num").value;
+
+            if (n === "") {
+                document.getElementById("result").innerHTML = "Please enter a number";
+                return;
+            }
+
+            let original = Math.abs(parseInt(n));
+            let temp = original;
+            let rev = 0;
+
+            while (temp > 0) {
+                let digit = temp % 10;
+                rev = rev * 10 + digit;
+                temp = Math.floor(temp / 10);
+            }
+
+            if (original === rev) {
+                document.getElementById("result").innerHTML =
+                    n + " is a Palindrome Number";
+            } else {
+                document.getElementById("result").innerHTML =
+                    n + " is NOT a Palindrome Number";
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prime Number Check</title>
+</head>
+<body>
+
+    <h2>Check Prime Number</h2>
+
+    <input type="number" id="num" placeholder="Enter a number">
+    <button onclick="checkPrime()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+        function checkPrime() {
+            let n = parseInt(document.getElementById("num").value);
+
+            if (isNaN(n) || n <= 1) {
+                document.getElementById("result").innerHTML =
+                    "Enter a number greater than 1";
+                return;
+            }
+
+            let i = 2;
+            let isPrime = true;
+
+            while (i <= Math.sqrt(n)) {
+                if (n % i === 0) {
+                    isPrime = false;
+                    break;
+                }
+                i++;
+            }
+
+            if (isPrime) {
+                document.getElementById("result").innerHTML =
+                    n + " is a Prime Number";
+            } else {
+                document.getElementById("result").innerHTML =
+                    n + " is NOT a Prime Number";
+            }
+        }
+    </script>
+
+</body>
+</html>

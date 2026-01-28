@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Largest of Two Numbers</title>
+</head>
+<body>
+
+    <h2>Find the Largest Number</h2>
+
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <br><br>
+    <button onclick="findLargest()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+        function findLargest() {
+            let a = document.getElementById("num1").value;
+            let b = document.getElementById("num2").value;
+
+            if (a === "" || b === "") {
+                document.getElementById("result").innerHTML = "Please enter both numbers";
+            } 
+            else if (Number(a) > Number(b)) {
+                document.getElementById("result").innerHTML = a + " is larger than " + b;
+            } 
+            else if (Number(b) > Number(a)) {
+                document.getElementById("result").innerHTML = b + " is larger than " + a;
+            } 
+            else {
+                document.getElementById("result").innerHTML = "Both numbers are equal";
+            }
+        }
+    </script>
+
+</body>
+</html>

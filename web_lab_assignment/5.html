@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Loop Example</title>
+</head>
+<body>
+
+    <h2>Numbers from 1 to 10</h2>
+    <button onclick="printNumbers()">Print</button>
+
+    <p id="output"></p>
+
+    <script>
+        function printNumbers() {
+            let text = "";
+
+            for (let i = 1; i <= 10; i++) {
+                text += i + " ";
+            }
+
+            document.getElementById("output").innerHTML = text;
+        }
+    </script>
+
+</body>
+</html>
